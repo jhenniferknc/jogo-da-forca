@@ -1,8 +1,8 @@
-## 🎮 Jogo da Forca
+## Jogo da Forca
 
-Bem vindo(a) ao **Jogo da Forca**! Um jogo clássico e divertido desenvolvido em Python, onde você testa suas habilidades tentando adivinhar a palavra secreta antes que suas tentativas acabem. 🔠
+Bem vindo(a) ao **Jogo da Forca**! Um jogo clássico e divertido desenvolvido em Python, onde você testa suas habilidades tentando adivinhar a palavra secreta antes que suas tentativas acabem. 
 
-## 🛠️ Funcionalidades
+## Funcionalidades
 
 - Escolha aleatória de palavras secretas.  
 - Exibição do progresso da palavra com letras acertadas.  
@@ -10,7 +10,7 @@ Bem vindo(a) ao **Jogo da Forca**! Um jogo clássico e divertido desenvolvido em
 - Feedback interativo com emojis para tornar a experiência mais imersiva.  
 - Exibição de letras erradas já tentadas.  
 
-## 🚀 Como Jogar
+## Como Jogar
 
 1. Clone este repositório:  
    ```bash
@@ -28,7 +28,7 @@ Bem vindo(a) ao **Jogo da Forca**! Um jogo clássico e divertido desenvolvido em
    - Evite repetir letras já tentadas.
    - Complete a palavra antes de errar 6 vezes!
 
-## 💡 Contribuições
+## Contribuições
 
 Contribuições são bem-vindas! Se tiver sugestões ou melhorias, abra uma **issue** ou envie um **pull request**.  
 
