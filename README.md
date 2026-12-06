@@ -14,7 +14,7 @@ Bem vindo(a) ao **Jogo da Forca**! Um jogo clássico e divertido desenvolvido em
 
 1. Clone este repositório:  
    ```bash
-   git clone https://github.com/jhenniferknc/JogoDaForca.git
+   git clone https://github.com/jhenniferknc/jogo-da-forca.git
    cd JogoDaForca
    ```  
 
